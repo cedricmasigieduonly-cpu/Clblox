@@ -1,0 +1,6 @@
+{
+  "name": "TirtaLab — Inovasi Interaktif SDG 6",
+  "description": "Platform edukasi dan simulasi interaktif SDG 6 (Air Bersih dan Sanitasi Layak) karya siswa SMA Kelas XI: simulator filtrasi air, kalkulator jejak air, dan papan aksi sekolah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
